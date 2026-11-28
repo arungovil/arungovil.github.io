@@ -36,11 +36,6 @@ export const ProjectsData = [
     url: "https://arungovil.github.io",
   },
   {
-    title: "StepForm",
-    description: "Multi step React form component using Context API",
-    url: "https://github.com/arungovil/StepForm",
-  },
-  {
     title: "ShareNotes",
     description: "Note sharing app for College using React Native & Firebase",
     url: "https://arungovil.github.io/ShareNotes/",

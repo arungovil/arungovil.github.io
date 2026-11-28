@@ -1,35 +1,35 @@
 ---
 title: "Setting up an Express app on Amazon EC2"
 date: 2022-12-22
-description: "The posts explains steps to set up an Express app on Amazon EC2"
+description: "This post explains the steps to set up an Express app on Amazon EC2"
 topic: "Amazon EC2"
 cover: "/img/posts/amazon-ec2-express.jpg"
 ---
 
-Setting up your Express app on Amazon EC2 is not as hard as you may think. Here, in this article I will explain each step involved in the process which you can follow along. Before getting started, make sure you have the following requirements ready.
+Setting up your Express app on Amazon EC2 is not as hard as you may think. In this article, I'll walk you through each step of the process. Before getting started, make sure you have the following requirements ready.
 
 ### Requirements
 
 - An AWS Account
 - Express backend API
 
-The tutorial can be split into 3 different section namely, EC2 Setup, Local environment setup and finally Nginx reverse proxy setup.
+The tutorial can be split into 3 sections: EC2 setup, local environment setup and finally Nginx reverse proxy setup.
 
-1. First thing first open your EC2 console and launch a new instance.
+1. First things first, open your EC2 console and launch a new instance.
 
-2. For the server configuration, you can select Ubuntu server with T2 micro instance.
+2. For the server configuration, you can select an Ubuntu server with a T2 micro instance.
 
-3. In the SSH section, you can generate a new SSH key, which you can download and keep it locally for later use.
+3. In the SSH section, you can generate a new SSH key, which you can download and keep locally for later use.
 
-4. The SSH section is followed by network part, where we will allow ssh and https connections so that we can access your EC2 instance through an SSH connection afterwards, as well as accept http requests to our server.
+4. The SSH section is followed by the network section, where we will allow SSH and HTTPS connections so that we can access your EC2 instance through an SSH connection afterwards, as well as accept HTTP requests to our server.
 
-5. Finally select launch instance and your instance will be ready to go.
+5. Finally, select launch instance and your instance will be ready to go.
 
-6. From the redirected page, you can select view all instance option to see all your active your instances.
+6. From the redirected page, you can select the view all instances option to see all your active instances.
 
-7. From the instance details table, you can copy the public IPV4 address which will come in use sooner.
+7. From the instance details table, you can copy the public IPv4 address, which will come in handy soon.
 
-8. Now open terminal in client computer and navigate to the folder containing ssh file (.pem). In the folder run the following code to access your EC2 instance over an SSH connection.
+8. Now open a terminal on your client computer and navigate to the folder containing the SSH file (.pem). In the folder, run the following code to access your EC2 instance over an SSH connection.
 
 ```bash
 ssh -i <PEM_FILE_NAME> OPERATING_SYSTEM@SERVER_IPV4_ADDRESS
@@ -41,7 +41,7 @@ ssh -i <PEM_FILE_NAME> OPERATING_SYSTEM@SERVER_IPV4_ADDRESS
 chmod 400 <PEM_FILE_NAME>
 ```
 
-10. On success, you will be logged in to the EC2 instance, and your terminal name will be replaced by Instance name. Just to keep packages updated, run the following commands: (in case you need to terminate the SSH connection, simply type exit in the terminal)
+10. On success, you will be logged in to the EC2 instance, and your terminal name will be replaced by the instance name. To keep packages updated, run the following commands. (If you need to terminate the SSH connection, simply type exit in the terminal.)
 
 ```bash
 sudo apt update
@@ -55,7 +55,7 @@ curl -s https://deb.nodesource.com/setup_16.x | sudo bash
 sudo apt install nodejs -y
 ```
 
-12. In case if the installation fails, as an alternate method you can use nvm to install nodejs with the following code;
+12. If the installation fails, you can use nvm as an alternative to install nodejs with the following code:
 
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
@@ -66,15 +66,15 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 nvm install --lts
 ```
 
-This will install the latest lts version of nodejs on you ec2 instance.
+This will install the latest LTS version of nodejs on your EC2 instance.
 
-13. As an optional step, you may install pm2 package manager to manage and overview nodejs processes.
+13. As an optional step, you may install the pm2 package manager to manage and overview nodejs processes.
 
 ```
 sudo npm install -g pm2
 ```
 
-14. At this stage, nodejs is ready to run, now you can start initializing our first server using Express. You can clone one of your express app to continue. Here, I'm cloning a sample Express app available in my github.
+14. At this stage, nodejs is ready to run, and you can start initializing your first server using Express. You can clone one of your Express apps to continue. Here, I'm cloning a sample Express app available on my GitHub.
 
 ```
 git clone https://github.com/arungovil/ExpressLibrary.git
@@ -82,31 +82,31 @@ cd ExpressLibrary; yarn install
 yarn dev
 ```
 
-15. To expose our app to public use, we will setup nginx reverse proxy. To install nginx, run;
+15. To expose our app to public use, we will set up an nginx reverse proxy. To install nginx, run:
 
 ```
 sudo apt update
 sudo apt install nginx
 ```
 
-16. Once installed, you can start accessing the cloud using http://<public-ip> url. If everything is set correctly, you will see a ‘Welcome to nginx’ page as result.
+16. Once installed, you can start accessing the cloud using the http://<public-ip> URL. If everything is set correctly, you will see a ‘Welcome to nginx’ page as a result.
 
-17. Now to redirect the request to our Express api, we need to configure the nginx by creating a file called config.conf inside /etc/nginx/conf.d folder.
+17. Now to redirect the request to our Express API, we need to configure nginx by creating a file called config.conf inside the /etc/nginx/conf.d folder.
 
-18. Move in to the nginx folder first using and create a file called config.conf.
+18. Move into the nginx folder first and create a file called config.conf.
 
 ```
 cd /etc/nginx/conf.d
 touch config.conf
 ```
 
-19. To edit the config.conf file, we will use nano text editor
+19. To edit the config.conf file, we will use the nano text editor.
 
 ```
 nano config.conf
 ```
 
-In the editor paste the following code snippet, make sure the port number is same as in your Express app, in this case 3000.
+In the editor, paste the following code snippet. Make sure the port number is the same as in your Express app, in this case 3000.
 
 ```
 server {
@@ -117,7 +117,7 @@ location / {
 }
 ```
 
-20. Finally, restart the nginx server and run the express app and our api will be live.
+20. Finally, restart the nginx server and run the Express app, and our API will be live.
 
 ```
 sudo service nginx restart
@@ -127,4 +127,4 @@ sudo service nginx restart
 cd ExpressLibrary; yarn dev
 ```
 
-Thats it, you have successfully deployed your express api to Amazon EC2 service. Now you can start accessing you api across various platforms endpoints available on top of your public ip address.
+That's it, you have successfully deployed your Express API to Amazon EC2. Now you can start accessing your API across various platforms using endpoints available on your public IP address.
