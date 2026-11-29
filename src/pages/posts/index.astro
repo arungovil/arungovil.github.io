@@ -4,7 +4,7 @@ import Base from "../../layouts/Base.astro";
 import { formatDate } from "../../lib/format.js";
 const posts = (await getCollection("posts")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---
-<Base title="Posts · Arun Govil" description="Short tutorials on React Native, AWS and web development.">
+<Base title="Posts · Arun" description="Short tutorials on React Native, AWS and web development.">
   <h1>Posts</h1>
   {posts.map((p) => (
     <p>

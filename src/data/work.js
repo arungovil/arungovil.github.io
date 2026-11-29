@@ -12,7 +12,7 @@ export const WorkExperience = [
     year: "Jun 2023 - Oct 2026",
     roles: [
       {
-        role: "Lead Software Engineer",
+        role: "Lead Software Engineer - Frontend",
         year: "Jul 2024 - Oct 2026",
         experience: [
           "Led a team of 5 frontend engineers, looking after architecture, code reviews and technical debt.",
