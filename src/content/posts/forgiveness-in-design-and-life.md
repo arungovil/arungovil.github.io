@@ -8,9 +8,9 @@ cover: "https://images.unsplash.com/photo-1779739691012-a64ffc183d50?w=1600&auto
 
 Not too long ago, I went through a painful experience that made me question human qualities I once thought were innate: trust, honesty, and integrity. In fact, it took me a while to realise it was the breach of trust that shattered me far more than the void left behind.
 
-> "Now the air I tasted and breathed has taken a turn." — Black, Pearl Jam
+> "Now the air I tasted and breathed has taken a turn." — [Black, Pearl Jam](https://en.wikipedia.org/wiki/Black_(Pearl_Jam_song))
 
-Fast forward a bit. Commuting back home on the metro, I was reading a copy of Apple’s 1992 *Human Interface Guidelines*, and I came across a section titled “Forgiveness.”
+Fast forward a bit. Commuting back home on the metro, I was reading a copy of Apple’s 1992 [*Human Interface Guidelines*](https://archive.org/details/macintosh-human-interface-guidelines-1992), and I came across a section titled “Forgiveness.”
 
 In design, forgiveness means making people feel safe enough to make mistakes while exploring a product. No matter how much training or documentation we provide, humans will still get things wrong. Most of us prefer figuring things out on our own anyway. Good software gives users the confidence to try new actions and explore unfamiliar features.
 
