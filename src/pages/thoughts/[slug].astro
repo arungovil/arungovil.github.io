@@ -16,6 +16,9 @@ const { Content } = await render(post);
     <p><small>{formatDate(date)} · {topic}</small></p>
     {cover && <img src={cover} alt="" />}
     <Content />
+    <footer>
+      <p><a href="/thoughts/">← Back to thoughts</a></p>
+    </footer>
   </article>
 </Base>
 <style>

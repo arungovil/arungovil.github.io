@@ -4,11 +4,11 @@ import Base from "../../layouts/Base.astro";
 import { formatDate } from "../../lib/format.js";
 const posts = (await getCollection("posts")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---
-<Base title="Posts · Arun" description="Short tutorials on React Native, AWS and web development.">
-  <h1>Posts</h1>
+<Base title="Thoughts · Arun" description="Thoughts on technology, design and life.">
+  <h1>Thoughts</h1>
   {posts.map((p) => (
     <p>
-      <a href={`/posts/${p.id}/`}>{p.data.title}</a><br />
+      <a href={`/thoughts/${p.id}/`}>{p.data.title}</a><br />
       {formatDate(p.data.date)} · {p.data.description}
     </p>
   ))}
