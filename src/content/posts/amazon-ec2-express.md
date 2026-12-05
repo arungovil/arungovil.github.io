@@ -1,9 +1,9 @@
 ---
-title: "Setting up an Express app on Amazon EC2"
+title: "Deploying an Express app on Amazon EC2"
 date: 2022-12-22
-description: "This post explains the steps to set up an Express app on Amazon EC2"
-topic: "Amazon EC2"
-cover: "/img/posts/amazon-ec2-express.jpg"
+description: "A guide to deploying an Express app on Amazon EC2 using Nginx."
+topic: "Tech"
+cover: "https://images.unsplash.com/photo-1564457461758-8ff96e439e83?w=1600&auto=format&fit=crop&q=80"
 ---
 
 Setting up your Express app on Amazon EC2 is not as hard as you may think. In this article, I'll walk you through each step of the process. Before getting started, make sure you have the following requirements ready.
