@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
   --link: #b3361b;
+  --muted: #595959;
 }
 body {
   max-width: 40rem;

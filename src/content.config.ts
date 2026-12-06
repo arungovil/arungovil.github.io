@@ -7,7 +7,7 @@ const posts = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     description: z.string(),
-    topic: z.string(),
+    tags: z.array(z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Tags must be lowercase URL slugs")).min(1),
     cover: z.string().optional(),
   }),
 });

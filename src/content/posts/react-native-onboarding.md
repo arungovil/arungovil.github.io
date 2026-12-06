@@ -2,7 +2,7 @@
 title: "1 Minute React Native Onboarding Screen"
 date: 2022-12-21
 description: "This tutorial helps you set up an onboarding screen in one minute"
-topic: "Tech"
+tags: ["tech"]
 cover: "https://images.unsplash.com/photo-1605379399642-870262d3d051?w=1600&auto=format&fit=crop&q=80"
 ---
 

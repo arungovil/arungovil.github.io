@@ -1,0 +1,16 @@
+---
+interface Props {
+  tags: string[];
+  active?: string;
+}
+const { tags, active } = Astro.props;
+---
+<p class="tags" aria-label="Filter thoughts by tag">
+  <a href="/thoughts/" aria-current={!active ? "page" : undefined}>All</a>
+  {tags.map((tag) => <><a href={`/thoughts/tag/${encodeURIComponent(tag)}/`} aria-current={active === tag ? "page" : undefined}>{tag.charAt(0).toUpperCase() + tag.slice(1)}</a>{" "}</>)}
+</p>
+<style>
+  .tags { display: flex; flex-wrap: wrap; gap: 0.75em; font-size: 0.9em; }
+  .tags a { color: var(--muted); text-decoration: none; }
+  .tags a:hover, .tags a[aria-current="page"] { color: var(--link); text-decoration: underline; }
+</style>

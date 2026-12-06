@@ -2,7 +2,7 @@
 title: "Deploying an Express app on Amazon EC2"
 date: 2022-12-22
 description: "A guide to deploying an Express app on Amazon EC2 using Nginx."
-topic: "Tech"
+tags: ["tech"]
 cover: "https://images.unsplash.com/photo-1564457461758-8ff96e439e83?w=1600&auto=format&fit=crop&q=80"
 ---
 

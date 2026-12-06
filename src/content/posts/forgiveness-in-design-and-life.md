@@ -2,7 +2,7 @@
 title: "Forgiveness in design, and life"
 date: 2026-12-06
 description: "On forgiveness in design and life, and the freedom to make mistakes."
-topic: "Design"
+tags: ["design"]
 cover: "https://images.unsplash.com/photo-1779739691012-a64ffc183d50?w=1600&auto=format&fit=crop&q=80"
 ---
 

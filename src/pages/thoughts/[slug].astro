@@ -7,13 +7,13 @@ export async function getStaticPaths() {
   return (await getCollection("posts")).map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
-const { title, date, topic, description, cover } = post.data;
+const { title, date, tags, description, cover } = post.data;
 const { Content } = await render(post);
 ---
 <Base title={`${title} · Arun`} {description}>
   <article>
     <h1>{title}</h1>
-    <p><small>{formatDate(date)} · {topic}</small></p>
+    <p><small>{formatDate(date)} · {tags.map((tag) => <><a class="tag" href={`/thoughts/tag/${encodeURIComponent(tag)}/`}>{tag.charAt(0).toUpperCase() + tag.slice(1)}</a>{" "}</>)}</small></p>
     {cover && <img src={cover} alt="" />}
     <Content />
     <footer>
@@ -22,6 +22,8 @@ const { Content } = await render(post);
   </article>
 </Base>
 <style>
+  .tag { color: var(--muted); }
+  .tag:hover { color: var(--link); }
   /* fixed box reserves the space, so text doesn't jump when the cover loads */
   img {
     width: 100%;
