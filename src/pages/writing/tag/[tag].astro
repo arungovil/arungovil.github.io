@@ -14,8 +14,8 @@ export async function getStaticPaths() {
 }
 const { tag, tags, posts } = Astro.props;
 ---
-<Base title={`${tag.charAt(0).toUpperCase() + tag.slice(1)} · Thoughts · Arun`} description={`Thoughts tagged ${tag}.`}>
-  <h1>Thoughts</h1>
+<Base title={`${tag.charAt(0).toUpperCase() + tag.slice(1)} · Writing · Arun`} description={`Writing tagged ${tag}.`}>
+  <h1>Writing</h1>
   <ThoughtTags {tags} active={tag} />
   <ThoughtList {posts} />
 </Base>

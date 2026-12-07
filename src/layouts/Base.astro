@@ -9,9 +9,9 @@ const { title, description } = Astro.props;
 const { pathname } = Astro.url;
 const nav = [
   { label: "About", href: "/" },
-  { label: "So far", href: "/so-far/" },
+  { label: "Work", href: "/work/" },
   { label: "Made", href: "/made/" },
-  { label: "Thoughts", href: "/thoughts/" },
+  { label: "Writing", href: "/writing/" },
 ];
 const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 ---

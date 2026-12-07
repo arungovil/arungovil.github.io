@@ -4,7 +4,9 @@ export const WorkExperience = [
     role: "Software Engineer",
     url: "https://teamohana.com/",
     year: "Nov 2026 - Present",
-    experience: ["Building agent experiences and the bits and pieces that make them work."],
+    experience: [
+      "Building agent experiences and the bits and pieces that make them work.",
+    ],
   },
   {
     title: "Unifize",

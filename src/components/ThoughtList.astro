@@ -9,7 +9,7 @@ const { posts } = Astro.props;
 ---
 {posts.map((post) => (
   <p>
-    <a href={`/thoughts/${post.id}/`}>{post.data.title}</a><br />
+    <a href={`/writing/${post.id}/`}>{post.data.title}</a><br />
     {formatDate(post.data.date)} · {post.data.description}
   </p>
 ))}

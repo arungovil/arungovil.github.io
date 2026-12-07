@@ -2,8 +2,8 @@
 import Base from "../layouts/Base.astro";
 import { WorkExperience } from "../data/work.js";
 ---
-<Base title="So far · Arun" description="Software Engineer at TeamOhana. Previously Lead Software Engineer at Unifize.">
-  <h1>So far</h1>
+<Base title="Work · Arun" description="Software Engineer at TeamOhana. Previously Lead Software Engineer at Unifize.">
+  <h1>Work</h1>
   {WorkExperience.map((w) => (
     <section>
       <h2><a href={w.url}>{w.title}</a> <small>{w.year}</small></h2>

@@ -7,8 +7,8 @@ import ThoughtTags from "../../components/ThoughtTags.astro";
 const posts = (await getCollection("posts")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 const tags = [...new Set(posts.flatMap((post) => post.data.tags))].sort();
 ---
-<Base title="Thoughts · Arun" description="Thoughts on technology, design and life.">
-  <h1>Thoughts</h1>
+<Base title="Writing · Arun" description="Writing on technology, design and life.">
+  <h1>Writing</h1>
   <ThoughtTags {tags} />
   <ThoughtList {posts} />
 </Base>
